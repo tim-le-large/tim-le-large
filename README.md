@@ -48,3 +48,10 @@ Flutter-focused software engineer (M.Sc., KIT Karlsruhe). I build clear mobile U
 For visitors: start with the pinned repositories on [my GitHub profile](https://github.com/tim-le-large).
 
 **License:** MIT (see [LICENSE](LICENSE)).
+
+## Side Projects (DACH)
+
+- **[xrechnung-klar.de](https://xrechnung-klar.de)** — Free browser viewer & required-field checker for XRechnung / ZUGFeRD XML invoices
+- **[registerapi.de](https://registerapi.de)** — German Handelsregister change alerts & JSON REST API ([examples](https://github.com/tim-le-large/handelsregister-api-examples))
+- **[sitewaechter.de](https://sitewaechter.de)** — Automated BFSG accessibility, GDPR tech, broken-link & SSL checks
+- **[n8n-nodes-lexware-office](https://github.com/tim-le-large/n8n-nodes-lexware-office)** — n8n community node for Lexware Office / lexoffice
